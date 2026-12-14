@@ -2,6 +2,8 @@
 import { useState } from "react";
 import SeriesList from "./components/SeriesList.jsx";
 import Mybutton from "./components/Mybutton.jsx";
+import Products from "./components/Products.jsx";
+
 
 export default function App() {
   // let counter = 1;
@@ -19,6 +21,7 @@ export default function App() {
       <Mybutton />
       <Mybutton />
       <Mybutton />
+      <Products/>
     </>
   );
 }
