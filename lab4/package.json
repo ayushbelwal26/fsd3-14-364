@@ -1,19 +1,20 @@
 {
-  "name": "lab4",
+  "name": "lab-4",
   "version": "1.0.0",
   "description": "",
-  "main": "index.js",
+  "main": "app.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1",
-    "start" : "node app.js",
-    "dev" : "nodemon app.js"
+    "start": "node app.js",
+    "dev": "nodemon app.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "nodemon": "^3.1.14"
+    "install": "^0.13.0",
+    "nodemon": "^3.1.14",
+    "to": "^0.2.9"
+  
   }
-
 }
