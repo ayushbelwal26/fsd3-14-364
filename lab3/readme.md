@@ -1,39 +1,33 @@
-Hyper Text Transfer Protocol
-Html - Hyper Text Markup Language
-CSS - Cascade Style Sheet
-NPM - Node Package Manager
-
-# http module
-
-hyper text transfer protocol
-html -> hyper text markup languange
-css -> cascading style sheet
-npm -> node package manager
-
-# Methods 
-    GET, POST, PUT, PATCH, DELETE
-
-# HTTP STATUS CODE
-    200 -> ok
-    201 -> created
-    202 -> Accepted
-    204 -> No content
-    400 -> Bad request
-    401 -> unauthorized
-    403 -> Forbidden
-    404 -> Not found
-    500 -> Internal server error
-    503 -> Service unavailable
-
-Any api can be of 4 types
-1. Get - Read
-2. Post - Create
-3. Put/Patch - Update
-4. Delete - Delete
-
-Api can be reposned by server with status code and json data. APi generally start with API/version.
-By default browser can check only get request. To check other three request type like post, put/patch and delete we require frontend or third party API tester like postman, thunderclient, ecoAPI.
-
+# Http Module:
+- Hyper Text Transfer Protocol
+- Html - Hyper Text Markup Language
+- CSS - Cascade Style Sheet
+- NPM - Node Package Manager
+## Http Methods:
+- req = url , method , socket , headers.
+- Get - by default any browser.
+- Post
+- Put
+- Patch
+- Delete
+### HTTP Status Codes: 
+- 200 okay
+- 201 created
+- 400 Bad Request
+- 401 UnAuthorized
+- 403 Forbidden
+- 404 Not Found
+- 500 Internal Server Error
+## Some imp terms: 
+- npm -> node install krne ke liye.
+- ctrl + C -> Terminate
+- npm start -> server start
+- npm run dev -> make changes in live server without terminating
+- text/plain
+- text/html
+- text/json
+- text/css
+- text/js
 ## Server can send data
 1. html content
 2. html files
@@ -44,14 +38,13 @@ By default browser can check only get request. To check other three request type
 7. file
 
 ## Server can set Header to send data
-
-1. res.writeHeader( )
+1. res.writeHeader()
 2. res.setHeader
 
-## Server can set status code
+## Server can set status code: 
 
-1. res.statusCode( )
-2. res.writeHeader( )
+1. res.statusCode()
+2. res.writeHeader()
 
 ## request methods
 
@@ -59,10 +52,7 @@ By default browser can check only get request. To check other three request type
 2. post
 3. put/patch
 4. delete
-
-## # NPM Project
-
-# NPM Project
+5. Routes
 
 # NPM Project
 
@@ -84,4 +74,3 @@ By default browser can check only get request. To check other three request type
     "dev" : "nodemon app.js:
 },
 ```
-'

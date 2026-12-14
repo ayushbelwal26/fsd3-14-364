@@ -18,6 +18,7 @@ const server = http.createServer((req,res)=>{
         res.end(JSON.stringify(products));
     }
     else if(req.url ==='/product' && req.method === 'POST'){
+        //retrive data from client
         let body = "" ;
         req.on("data",(chunk)=>{
             body += chunk;
@@ -30,6 +31,7 @@ const server = http.createServer((req,res)=>{
         res.writeHead(201,{
             "content-type":"application/json",
         })
+        //send back the status
         res.end(JSON.stringify({
             msg:"product added",
             products,
@@ -46,4 +48,4 @@ const server = http.createServer((req,res)=>{
     }
 });
 
-server.listen(3000,()=> console.log("your prg11 is running"));
+server.listen(3000,()=> console.log("your prg10 is running"));
