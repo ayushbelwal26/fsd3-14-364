@@ -27,3 +27,6 @@ const main = () => {
     console.log("end");
 };
 main();
+
+//Promise - Payment ka tab tak wait kro jab tak aaye na.
+//async/await
